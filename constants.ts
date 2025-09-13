@@ -1,0 +1,142 @@
+
+import type { Topic, Project, ProjectCategory, Category, TGEStatus } from './types';
+
+export const TOPIC_LEADERBOARDS: Topic[] = [
+    { name: 'CT Leaderboard', iconUrl: 'https://kaito-public-assets.s3.us-west-2.amazonaws.com/yapper/icon/ct-leaderboard.svg', href: '#' },
+    { name: 'VC Leaderboard', iconUrl: 'https://kaito-public-assets.s3.us-west-2.amazonaws.com/yapper/icon/VC.svg', href: '#' },
+    { name: 'AI Agent Leaderboard', iconUrl: 'https://kaito-public-assets.s3.us-west-2.amazonaws.com/yapper/icon/icon-robot.svg', href: '#' },
+    { name: 'Crypto x AI', iconUrl: 'https://kaito-public-assets.s3.us-west-2.amazonaws.com/yapper/icon/CryptoxAI.png', href: '#' },
+    { name: 'ZK Leaderboard', iconUrl: 'https://kaito-public-assets.s3.us-west-2.amazonaws.com/yapper/icon/ZK.png', href: '#' }
+];
+
+export const CATEGORIES: Category[] = ['L0/L1', 'L2', 'AI', 'AI Agents', 'DeFi', 'Consumer', 'Culture', 'ZK', 'Interop', 'BTCFi', 'Others'];
+export const TGE_STATUSES: TGEStatus[] = ['Pre-TGE', 'Post-TGE'];
+
+
+export const PROJECT_CATEGORIES: ProjectCategory[] = [
+    { name: 'L0/L1', gradient: 'linear-gradient(rgba(68, 246, 216, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'L2', gradient: 'linear-gradient(rgba(100, 150, 255, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'AI', gradient: 'linear-gradient(rgba(255, 100, 150, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'AI Agents', gradient: 'linear-gradient(rgba(200, 120, 255, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'DeFi', gradient: 'linear-gradient(rgba(255, 180, 80, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'Consumer', gradient: 'linear-gradient(rgba(80, 200, 255, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'Culture', gradient: 'linear-gradient(rgba(255, 80, 200, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'ZK', gradient: 'linear-gradient(rgba(150, 220, 80, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'Interop', gradient: 'linear-gradient(rgba(220, 150, 80, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'BTCFi', gradient: 'linear-gradient(rgba(255, 215, 0, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+    { name: 'Others', gradient: 'linear-gradient(rgba(180, 180, 180, 0.15) 0%, rgba(16, 18, 22, 0) 100%)' },
+];
+
+export const ALL_PROJECTS: Project[] = [
+    // L0/L1
+    { name: 'Aptos', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FAPT%252F0698861d44f2b92255c827d10a6479f1/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'Berachain', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fyapper%252Ficon%252FBerachain.svg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Camp Network', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FCAMP%252FCAMP.jpg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Ethereum', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FETH%252F31fdc17042186e3c6d95269281e06a94/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'Fogo', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FFOGO%252FFOGO.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Injective', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FINJ%252FINJ.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'Irys', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FIRYS%252FIRYS.jpg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Kaia', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FKAIA%252FKAIA.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'MANTRA', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FOM%252FOM_1.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'Mavryk', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMAVRYK%252FMAVRYK.jpg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Monad', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fyapper%252Ficon%252FMonad.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Movement', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMOVEMENT%252FMOVEMENT.jpg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Near', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FNEAR%252F5515f26bd8870ae5953ebac9067383ae/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'PEAQ', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPEAQ%252FPEAQ.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Polkadot', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FDOT%252FDOT.jpg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'Sei', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSEI%252Fec92adf7ddda0286110f4ee4adf4f722/w=48&q=90', href: '#', category: 'L0/L1', status: 'Post-TGE' },
+    { name: 'Somnia', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSOMNIA%252FSOMNIA.jpg/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Sonic', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FS%252FS.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'Story', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSTORYPROTOCOL%252FSTORYPROTOCOL.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    { name: 'XION', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fyapper%252Ficon%252Fxion.png/w=48&q=90', href: '#', category: 'L0/L1', status: 'Pre-TGE' },
+    // L2
+    { name: 'Arbitrum', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FARB%252FARB.png/w=48&q=90', href: '#', category: 'L2', status: 'Post-TGE' },
+    { name: 'Katana', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FKAT%252FKAT.png/w=48&q=90', href: '#', category: 'L2', status: 'Pre-TGE' },
+    { name: 'Mantle', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMNT%252FMNT.png/w=48&q=90', href: '#', category: 'L2', status: 'Post-TGE' },
+    { name: 'MegaETH', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMEGAETH%252FMEGAETH.jpg/w=48&q=90', href: '#', category: 'L2', status: 'Pre-TGE' },
+    { name: 'Polygon', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPOL%252FPOL.png/w=48&q=90', href: '#', category: 'L2', status: 'Post-TGE' },
+    { name: 'SOON', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSOON%252FSOON.png/w=48&q=90', href: '#', category: 'L2', status: 'Pre-TGE' },
+    // AI
+    { name: 'Kaito', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fwww.kaito.ai%252Fhead_pic-dark.png/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: '0G', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252F0G%252F0G.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'Allora', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FALLORA%252FALLORA.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'EverlynAI', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FEVERLYN%252FEVERLYN.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'IQ', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FIQ%252F45a8f74e599aec431cf690f66d8d4b0d/w=48&q=90', href: '#', category: 'AI', status: 'Post-TGE' },
+    { name: 'Mira Network', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMIRA%252FMIRA.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'Novastro', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FNYT%252FNYT.png/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'Noya.ai', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FNOYA%252FNOYA.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'OpenLedger', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FOPENLEDGER%252FOPENLEDGER.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'PlayAI', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPLAYAI%252FPLAYAI.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'Sapien', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSAPIEN%252FSAPIEN.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'Sentient', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSENTIENT%252FSENTIENT.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    { name: 'UXLINK', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FUXLINK%252FUXLINK.jpg/w=48&q=90', href: '#', category: 'AI', status: 'Pre-TGE' },
+    // AI Agents
+    { name: 'CreatorBid', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FCREATORBID%252FCREATORBID.jpg/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'INFINIT', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FINFINIT%252FINFINIT.png/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Newton', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FNEWTON%252FNEWTON.jpg/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Surf', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSURF%252FSURF.jpg/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Symphony', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSYMPHONY%252FSYMPHONY.jpg/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Theoriq', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FTHEORIQ%252FTHEORIQ.jpg/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Virtuals Protocol', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FVIRTUAL%252FVIRTUAL.png/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Warden Protocol', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FWARP%252FWARP.png%253Fv%253D1/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    { name: 'Wayfinder', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FWAYFINDER%252FWAYFINDER.jpg/w=48&q=90', href: '#', category: 'AI Agents', status: 'Pre-TGE' },
+    // DeFi
+    { name: 'Bluefin', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FBLUE%252FBLUE2.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'dYdX', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FDYDX%252FDYDX.jpg/w=48&q=90', href: '#', category: 'DeFi', status: 'Post-TGE' },
+    { name: 'Falcon Finance', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FFALCON%252FFALCON.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Frax', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FFRAX%252F6b6aaf014e21732d8fbc4592086a74e8/w=48&q=90', href: '#', category: 'DeFi', status: 'Post-TGE' },
+    { name: 'Huma', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FHUMAFINANCE%252FHUMAFINANCE.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Mitosis', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMITOSIS%252FMITOSIS.jpg/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Momentum', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMOMENTUM%252FMOMENTUM.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Multipli', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMULTIPLI%252FMULTIPLI.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Orderly', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FORDERLYNETWORK%252FORDERLYNETWORK.jpg/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'PARADEX', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fyapper%252Ficon%252Fparadex.png%253Fv%253D1/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Pyth', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPYTH%252FPYTH.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Post-TGE' },
+    { name: 'Soul Protocol', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSO%252FSO.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Turtle Club', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FTURTLECLUB%252FTURTLECLUB.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    { name: 'Walrus', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FWAL%252FWAL.png/w=48&q=90', href: '#', category: 'DeFi', status: 'Pre-TGE' },
+    // Consumer
+    { name: 'Defi App', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FDEFIAPP%252FDEFIAPP.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Hana', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FHANAHANA%252FHANAHANA.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Infinex', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FINFINEX%252FINFINEX.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Lumiterra', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FLUMITERRA%252FLUMITERRA.png/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'MapleStory Universe', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMAPLESTORYUNIVERSE%252FMAPLESTORYUNIVERSE.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Metawin', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMETAWIN%252FMETAWIN.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Puffpaw', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPUFFPAW%252FPUFFPAW.png/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Sidekick', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSIDEKICK%252FSIDEKICK.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'Sophon', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSOPHON%252FSOPHON.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    { name: 'YEET', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FYEET%252FYEET.jpg/w=48&q=90', href: '#', category: 'Consumer', status: 'Pre-TGE' },
+    // Culture
+    { name: 'ANIME', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FANIME%252FANIME.jpg/w=48&q=90', href: '#', category: 'Culture', status: 'Post-TGE' },
+    { name: 'Boop', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FBOOPBOOPFUN%252FBOOPBOOPFUN.png/w=48&q=90', href: '#', category: 'Culture', status: 'Post-TGE' },
+    { name: 'Doodles', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FDOOD%252FDOOD.png/w=48&q=90', href: '#', category: 'Culture', status: 'Post-TGE' },
+    { name: 'MemeX', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMEMEX%252FMEMEX.png%253Fv%253D1/w=48&q=90', href: '#', category: 'Culture', status: 'Pre-TGE' },
+    { name: 'Moonbirds', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMOONBIRDS%252FMOONBIRDS.jpg/w=48&q=90', href: '#', category: 'Culture', status: 'Post-TGE' },
+    { name: 'PENGU', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPENGU%252FPENGU.png/w=48&q=90', href: '#', category: 'Culture', status: 'Post-TGE' },
+    // ZK
+    { name: 'Boundless', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FBOUNDLESS%252FBOUNDLESS.jpg/w=48&q=90', href: '#', category: 'ZK', status: 'Pre-TGE' },
+    { name: 'Cysic', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FCYSIC%252FCYSIC.png/w=48&q=90', href: '#', category: 'ZK', status: 'Pre-TGE' },
+    { name: 'Starknet', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSTARKNET%252FSTARKNET.png/w=48&q=90', href: '#', category: 'ZK', status: 'Post-TGE' },
+    { name: 'Succinct', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSUCCINCT%252FSUCCINCT.jpg/w=48&q=90', href: '#', category: 'ZK', status: 'Pre-TGE' },
+    { name: 'Zcash', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FZEC%252F3e3b5d8d0c039a6e28075284a7d70862/w=48&q=90', href: '#', category: 'ZK', status: 'Post-TGE' },
+    // Interop
+    { name: 'Caldera', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FCALDERA%252FCALDERA.png/w=48&q=90', href: '#', category: 'Interop', status: 'Pre-TGE' },
+    { name: 'Initia', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FINITIA%252FINITIA.jpg/w=48&q=90', href: '#', category: 'Interop', status: 'Pre-TGE' },
+    { name: 'Kinto', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FKINTO%252FKINTO.png/w=48&q=90', href: '#', category: 'Interop', status: 'Pre-TGE' },
+    { name: 'Skate', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSKATE%252FSKATE.jpg/w=48&q=90', href: '#', category: 'Interop', status: 'Pre-TGE' },
+    { name: 'Union', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FUNION%252FUNION.png/w=48&q=90', href: '#', category: 'Interop', status: 'Pre-TGE' },
+    // BTCFi
+    { name: 'Corn', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FCORN%252FCORN.png/w=48&q=90', href: '#', category: 'BTCFi', status: 'Pre-TGE' },
+    { name: 'GOAT Network', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FGOATNETWORK%252FGOATNETWORK.jpg/w=48&q=90', href: '#', category: 'BTCFi', status: 'Pre-TGE' },
+    { name: 'Lombard', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FLOMBARD%252FLOMBARD.png/w=48&q=90', href: '#', category: 'BTCFi', status: 'Pre-TGE' },
+    { name: 'Portal to BTC', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FPORTALPORTAL%252FPORTALPORTAL.png/w=48&q=90', href: '#', category: 'BTCFi', status: 'Post-TGE' },
+    { name: 'SatLayer', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FSATLAYER%252FSATLAYER.png/w=48&q=90', href: '#', category: 'BTCFi', status: 'Pre-TGE' },
+    // Others
+    { name: 'Anoma', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FANOMA%252FANOMA.jpg/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+    { name: 'Billions Network', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FBILLIONS%252FBILLIONS.jpg/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+    { name: 'Bless', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FBLS%252FBLS.png%253Fv%253D1/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+    { name: 'Bybit TradFi', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FBYBIT%252FBYBIT.jpg/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+    { name: 'Humanity Protocol', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FHUMANITY%252FHUMANITY.jpg%253Fv%253D1/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+    { name: 'Multibank', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FMULTIBANK%252FMULTIBANK.jpg/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+    { name: 'Thrive Protocol', iconUrl: 'https://img.kaito.ai/v1/https%253A%252F%252Fkaito-public-assets.s3.us-west-2.amazonaws.com%252Fticker-icons%252FTHRIVE%252FTHRIVE.jpg/w=48&q=90', href: '#', category: 'Others', status: 'Pre-TGE' },
+];
